@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./app/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    
+    <title>Gestión de Customers</title>
+</head>
+
+<body class="p-4">
+                    
+    <h1 class="mb-4">Gestión de Customers</h1>
+
+    <!-- Form -->
+       <form id="customerForm" class="mb-4">
+        <input type="hidden" id="id_costumer">
+
+        <div class="row g-3">
+            <div class="col-md-2">
+                <input type="text" class="form-control" id="name_costumer" placeholder="Nombre del Customer" required>
+            </div>
+            <div class="col-md-2">
+                <input type="text" class="form-control" id="dni" placeholder="DNI" required>
+            </div>
+            <div class="col-md-2">
+                <input type="text" class="form-control" id="adress" placeholder="Dirección">
+            </div>
+            <div class="col-md-2">
+                <input type="tel" class="form-control" id="phone" placeholder="Teléfono" required>
+            </div>
+            <div class="col-md-2">
+                <input type="email" class="form-control" id="email" placeholder="Email" required>
+            </div>
+            <div class="col-md-2">
+                <button type="submit" class="btn btn-primary w-100">Guardar</button>
+            </div>
+        </div>
+    </form>
+
+    <!-- Table -->
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>DNI</th>
+                <th>Dirección</th>
+                <th>Teléfono</th>
+                <th>Email</th>
+                <th>Fecha Creación</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tablaCustomers">
+            <!-- Dates -->
+        </tbody>
+    </table>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script type="module" src="./app/js/main.js"></script>
+</body>
+
+</html>
